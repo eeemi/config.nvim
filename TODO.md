@@ -1,5 +1,10 @@
 # TODO
 
+- [ ] [folke/snacks](https://github.com/folke/snacks.nvim)
+    - [ ] images in terminal [snacks.nvim/image](https://github.com/folke/snacks.nvim/blob/main/docs/image.md)
+    - [ ] scope detection based on treesitter or indent [snacks.nvim/scope](https://github.com/folke/snacks.nvim/blob/main/docs/scope.md)
+        - [ ] compare to this: indent scope [nvim-mini/mini.indentscope](https://github.com/nvim-mini/mini.indentscope)
+    - [ ] and more
 - [ ] lsp floating window resize/options configuration
 - [ ] `.luarc.json`?
 - [ ] for automatic function signature, check out [ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim)
@@ -9,8 +14,9 @@
 - [x] refactor 'nvim-lspconfig' into 'vim.lsp.config'
     - [REASON](https://www.reddit.com/r/neovim/comments/1jxv6c0/nvimlspconfig_has_now_migrated_to_use_the_new/)
     - [more info](https://github.com/neovim/nvim-lspconfig/commit/81a570f58b2113cc2d538efae743ad38d6ab564f)
-- [x] Maybe just easier to setup [iron.nvim](https://github.com/Vigemus/iron.nvim) and configure yourself
-    - [ ] is there a way to include images, e.g., `matplotlib` plots? 
+- [x] [iron.nvim](https://github.com/Vigemus/iron.nvim)
+    - [x] is there a way to include images, e.g., `matplotlib` plots? 
+        - [ ] [snacks.nvim/image](https://github.com/folke/snacks.nvim/blob/main/docs/image.md)
     - [ ] cell runtime counter in repl?
         - maybe with the the plugins mentioned below?
     - Also check out these:
