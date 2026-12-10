@@ -58,7 +58,8 @@ return {
     vim.keymap.set('n', '<leader>fD', builtin.lsp_dynamic_workspace_symbols, { desc = 'Telescope [D]ynamic workspace symbols' })
     vim.keymap.set('n', '<leader>ft', [[:TodoTelescope<CR>]], { desc = 'Telescope [t]odo list (all)' })
     vim.keymap.set('n', '<leader>fT', [[:TodoTelescope keywords=TODO,FIX,FIXME,BUG,FIXIT,ISSUE<CR>]], { desc = 'Telescope [T]odo list' })
-    vim.keymap.set('n', '<leader>fm', builtin.man_pages, { desc = 'Telescope [m]an pages' })
+    vim.keymap.set('n', '<leader>fm', function() builtin.man_pages { sections = { '1', '8' } } end, { desc = 'Telescope [m]an pages' })
+    vim.keymap.set('n', '<leader>fM', function() builtin.man_pages { sections = { 'ALL' } } end, { desc = 'Telescope [M]an pages (all)' })
 
     end,
 }
